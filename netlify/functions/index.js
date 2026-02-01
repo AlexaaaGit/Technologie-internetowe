@@ -5,7 +5,7 @@ exports.handler = async function(event, context) {
     const html = `
 <html>
 <head>
-<title>Rozwiązanie zadania 2.1</title>
+<title>Rozwiązanie zadania PZC 2.1</title>
 </head>
 <body>
 ${isoDate}
